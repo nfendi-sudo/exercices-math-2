@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سلسلة بكالوريا: الدوال الأسية واللوغاريتمية</title>
+    
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Amiri&family=Cairo:wght@400;700&display=swap');
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 20px;
+            color: #222;
+        }
+
+        .exam-container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            border-top: 15px solid #1a237e;
+        }
+
+        .header {
+            text-align: center;
+            border-bottom: 2px solid #333;
+            margin-bottom: 30px;
+            padding-bottom: 10px;
+        }
+
+        .header h1 {
+            font-family: 'Amiri', serif;
+            font-size: 28px;
+            color: #1a237e;
+            margin: 10px 0;
+        }
+
+        .exercise {
+            margin-bottom: 50px;
+            line-height: 1.8;
+        }
+
+        .exercise-title {
+            font-family: 'Amiri', serif;
+            font-size: 22px;
+            font-weight: bold;
+            color: #b71c1c;
+            border-right: 6px solid #b71c1c;
+            padding-right: 15px;
+            margin-bottom: 20px;
+            background: #fff8f8;
+        }
+
+        .part {
+            font-weight: bold;
+            text-decoration: underline;
+            color: #1a237e;
+            display: block;
+            margin: 15px 0 10px 0;
+        }
+
+        .questions {
+            list-style-type: decimal;
+            padding-right: 25px;
+        }
+
+        .questions li {
+            margin-bottom: 12px;
+        }
+
+        .btn-download {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            background: #2e7d32;
+            color: white;
+            padding: 15px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            border: none;
+            cursor: pointer;
+        }
+
+        @media print {
+            .btn-download { display: none; }
+            body { background: white; padding: 0; }
+            .exam-container { box-shadow: none; width: 100%; max-width: 100%; border: none; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="exam-container">
+    <div class="header">
+        <p>الجمهورية الجزائرية الديمقراطية الشعبية</p>
+        <h1>سلسلة مسائل الدوال الشاملة (6 تمارين نوعية)</h1>
+        <p>مستوى: سنة ثالثة ثانوي (شعبة علوم تجريبية | تقني رياضي | رياضيات)</p>
+    </div>
+
+    <div class="exercise">
+        <div class="exercise-title">التمرين الأول: الدالة الأسية والمناقشة المائلة</div>
+        <span class="part">الجزء الأول:</span>
+        \( g \) دالة معرفة على \( \mathbb{R} \) بـ: \( g(x) = (x-1)e^x + 1 \).
+        <ul class="questions">
+            <li>احسب النهايات عند \( -\infty \) و \( +\infty \).</li>
+            <li>ادرس اتجاه تغير الدالة \( g \) ثم شكل جدول تغيراتها.</li>
+            <li>استنتج إشارة \( g(x) \) على \( \mathbb{R} \).</li>
+        </ul>
+        <span class="part">الجزء الثاني:</span>
+        \( f \) دالة معرفة على \( \mathbb{R} \) بـ: \( f(x) = x + (x-2)e^x \).
+        <ul class="questions">
+            <li>احسب النهايات، ثم بين أن المستقيم \( (\Delta): y=x \) مقارب مائل للمنحنى عند \( -\infty \).</li>
+            <li>ادرس وضعية المنحنى \( (C_f) \) بالنسبة إلى المستقيم \( (\Delta) \).</li>
+            <li>أثبت أن \( f'(x) = g(x) \) ثم استنتج جدول تغيرات الدالة \( f \).</li>
+            <li>بين أن المنحنى يقبل نقطة انعطاف \( \omega \) يطلب تعيين إحداثياتها.</li>
+            <li>ناقش بيانياً حسب قيم الوسيط الحقيقي \( m \) عدد حلول المعادلة: \( f(x) = x + m \).</li>
+        </ul>
+    </div>
+
+    <div class="exercise">
+        <div class="exercise-title">التمرين الثاني: الدالة اللوغاريتمية والوضعية النسبية</div>
+        <span class="part">الجزء الأول:</span>
+        \( g(x) = x^2 + 1 - \ln x \) معرفة على \( ]0, +\infty[ \).
+        <ul class="questions">
+            <li>ادرس تغيرات \( g \) ثم استنتج أن \( g(x) > 0 \) تماماً.</li>
+        </ul>
+        <span class="part">الجزء الثاني:</span>
+        \( f(x) = x + 1 + \frac{\ln x}{x} \) معرفة على \( ]0, +\infty[ \).
+        <ul class="questions">
+            <li>احسب النهايات عند أطراف مجال التعريف، وفسر النتيجة هندسياً عند \( 0 \).</li>
+            <li>بين أن المستقيم \( (\Delta): y = x+1 \) مقارب مائل للمنحنى عند \( +\infty \).</li>
+            <li>ادرس وضعية المنحنى \( (C_f) \) بالنسبة إلى المستقيم \( (\Delta) \).</li>
+            <li>أثبت أن \( f'(x) = \frac{g(x)}{x^2} \) وشكل جدول تغيرات الدالة \( f \).</li>
+            <li>بين أن المعادلة \( f(x)=0 \) تقبل حلاً وحيداً \( \alpha \) في المجال \( [0.2, 0.3] \).</li>
+        </ul>
+    </div>
+
+    <div class="exercise">
+        <div class="exercise-title">التمرين الثالث: تناظر الدالة والوضع مع المماس</div>
+        نعتبر الدالة \( f \) المعرفة بـ: \( f(x) = \frac{e^x - 1}{e^x + 1} \).
+        <ul class="questions">
+            <li>بين أن \( f \) دالة فردية، وفسر ذلك بالنسبة للمنحنى \( (C_f) \).</li>
+            <li>احسب النهايات واستنتج المستقيمات المقاربة الأفقية.</li>
+            <li>ادرس اتجاه تغير الدالة \( f \) وشكل جدول تغيراتها.</li>
+            <li>اكتب معادلة المماس \( (T) \) عند النقطة ذات الفاصلة \( 0 \).</li>
+            <li>ادرس إشارة الفرق \( f(x) - x \) واستنتج وضعية المنحنى بالنسبة للمماس \( (T) \).</li>
+        </ul>
+    </div>
+
+    <div class="exercise">
+        <div class="exercise-title">التمرين الرابع: لوغاريتم القيمة المطلقة</div>
+        نعتبر الدالة \( f \) المعرفة بـ: \( f(x) = \ln |x^2 - 1| \).
+        <ul class="questions">
+            <li>عين مجموعة التعريف \( D_f \) واحسب النهايات عند حدودها.</li>
+            <li>ادرس شفعية الدالة \( f \).</li>
+            <li>ادرس تغيرات الدالة \( f \) على المجال \( ]1, +\infty[ \).</li>
+            <li>ناقش بيانياً حسب قيم الوسيط \( m \) عدد حلول المعادلة: \( |x^2 - 1| = e^m \).</li>
+        </ul>
+    </div>
+
+    <div class="exercise">
+        <div class="exercise-title">التمرين الخامس: حصر الصور والقيم المتوسطة</div>
+        <span class="part">الجزء الأول:</span>
+        أثبت أن المعادلة \( e^x + x + 1 = 0 \) تقبل حلاً وحيداً \( \alpha \) حيث \( -1.28 < \alpha < -1.27 \).
+        <span class="part">الجزء الثاني:</span>
+        نعتبر \( f(x) = \frac{xe^x}{e^x + 1} \).
+        <ul class="questions">
+            <li>احسب النهايات وبين أن المستقيم \( y=x \) مقارب مائل عند \( +\infty \).</li>
+            <li>بين أن \( f'(x) = \frac{e^x(e^x + x + 1)}{(e^x + 1)^2} \).</li>
+            <li>أثبت أن \( f(\alpha) = \alpha + 1 \) ثم استنتج حصراً للعدد \( f(\alpha) \).</li>
+        </ul>
+    </div>
+
+    <div class="exercise">
+        <div class="exercise-title">التمرين السادس: نقطة الانعطاف والمناقشة الدورانية</div>
+        لتكن الدالة \( f \) المعرفة بـ: \( f(x) = (2-x)e^x - 2 \).
+        <ul class="questions">
+            <li>ادرس نهايات الدالة وتغيراتها.</li>
+            <li>بين أن المنحنى يقطع محور الفواصل في نقطتين إحداهما \( O(0,0) \).</li>
+            <li>أثبت أن المنحنى يقبل نقطة انعطاف عند الفاصلة \( x=0 \).</li>
+            <li>اكتب معادلة المماس \( (T) \) للمنحنى عند النقطة \( O \).</li>
+            <li>ناقش بيانياً حسب قيم الوسيط الحقيقي \( m \) عدد حلول المعادلة: \( f(x) = mx - 2 \).</li>
+        </ul>
+    </div>
+
+    <p style="text-align: center; color: #777;">— انتهت السلسلة الشاملة —</p>
+</div>
+
+<button class="btn-download" onclick="window.print()">📥 حفظ السلسلة PDF</button>
+
+</body>
+</html>
